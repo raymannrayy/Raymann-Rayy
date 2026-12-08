@@ -1,0 +1,14 @@
+RAYMANN RAYY KNOWLEDGE HUB — INSTALLATION
+
+This ZIP contains five additional pages: artist.html, music.html, the-night-man.html, credits.html, faq.html, plus an updated sitemap.xml.
+
+Upload the five HTML files into the ROOT of the existing GitHub repository raymannrayy/Raymann-Rayy. Do NOT replace index.html. Replace the existing sitemap.xml with the included sitemap.xml. Keep existing robots.txt and image assets.
+
+After publishing, the pages will be available at:
+https://raymannrayy.github.io/Raymann-Rayy/artist.html
+https://raymannrayy.github.io/Raymann-Rayy/music.html
+https://raymannrayy.github.io/Raymann-Rayy/the-night-man.html
+https://raymannrayy.github.io/Raymann-Rayy/credits.html
+https://raymannrayy.github.io/Raymann-Rayy/faq.html
+
+Then submit the updated sitemap in Google Search Console. No page can guarantee search ranking or AI ingestion. The content is artist-authored and does not claim independent press coverage.
