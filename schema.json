@@ -5,7 +5,7 @@
       "@type": "Person",
       "@id": "https://musicbrainz.org/artist/d6f90df4-5c65-4f20-a7ce-012e657e45ae#artist",
       "name": "Raymann Rayy",
-      "description": "Raymann Rayy is an Indian independent music artist and creative storyteller whose work brings together contemporary music, visual storytelling and human emotion. His creative practice spans songwriting, composition, music direction and the development of cinematic music concepts.",
+      "description": "Raymann Rayy brings together songwriting, composition, performance and visual storytelling. His work moves across romantic, cinematic and devotional expression, with each release contributing to a wider creative identity.",
       "sameAs": [
         "https://open.spotify.com/artist/12O0QpNqkv87j4UoL214OR",
         "https://youtube.com/@raymannrayy",
@@ -13,9 +13,23 @@
         "https://music.apple.com/us/artist/raymann-rayy/1463452369",
         "https://musicbrainz.org/artist/d6f90df4-5c65-4f20-a7ce-012e657e45ae"
       ],
+      "jobTitle": [
+        "Writer",
+        "Composer",
+        "Singer",
+        "Director"
+      ],
       "subjectOf": {
         "@id": "#the-night-man"
-      }
+      },
+      "knowsAbout": [
+        "Songwriting",
+        "Music composition",
+        "Singing",
+        "Visual storytelling",
+        "Romantic music",
+        "Devotional music"
+      ]
     },
     {
       "@type": "CreativeWork",
@@ -24,13 +38,27 @@
       "creator": {
         "@id": "https://musicbrainz.org/artist/d6f90df4-5c65-4f20-a7ce-012e657e45ae#artist"
       },
-      "description": "Inspired by the transition from sunset into twilight and moonlight. Its recurring creative pillars are Sunset (emotions awakening), Moon (the inner world finding light) and XOXO (love and connection). Individual songs can stand alone while visuals, themes and recurring details reveal connections between chapters."
+      "description": "The Night Man is an evolving musical world shaped by the many moods of the night—romance, mystery, intimacy and reflection. Each release reveals another emotional chapter. Songs can stand alone while recurring visuals, themes and details reveal connections.",
+      "genre": [
+        "Romantic music",
+        "Cinematic music"
+      ],
+      "abstract": "An evolving musical world shaped by romance, mystery, intimacy and reflection.",
+      "keywords": [
+        "After sunset. Before sunrise.",
+        "Sunset",
+        "Moon",
+        "XOXO",
+        "Love",
+        "Connection"
+      ]
     },
     {
       "@type": "Organization",
       "@id": "#jgrander",
       "name": "JGrander",
-      "description": "Music label associated with Raymann Rayy's releases and wider music-business activities."
+      "description": "Independent music label and company. JGrander presents and develops the Raymann Rayy catalogue, supporting the artist's releases and creative direction.",
+      "url": "https://raymannrayy.github.io/Raymann-Rayy/"
     },
     {
       "@type": "MusicRecording",
@@ -61,8 +89,15 @@
       "publisher": {
         "@id": "#jgrander"
       },
-      "description": "A devotional musical project rooted in devotion to Shri Ram and Hanumanji. The audio was released on 16 January 2024; the music video followed on 22 January 2024.",
       "contributor": [
+        {
+          "@type": "Role",
+          "roleName": "primary artist",
+          "actor": {
+            "@type": "Person",
+            "name": "Raymann Rayy"
+          }
+        },
         {
           "@type": "Role",
           "roleName": "composer",
@@ -103,7 +138,8 @@
             "name": "Raymann Rayy"
           }
         }
-      ]
+      ],
+      "description": "A devotional musical project rooted in devotion to Shri Ram and Hanumanji. The audio was released on 16 January 2024; the music video followed on 22 January 2024."
     },
     {
       "@type": "MusicRecording",
@@ -134,8 +170,15 @@
       "publisher": {
         "@id": "#jgrander"
       },
-      "description": "A beatless reprise version of the devotional composition.",
       "contributor": [
+        {
+          "@type": "Role",
+          "roleName": "primary artist",
+          "actor": {
+            "@type": "Person",
+            "name": "Raymann Rayy"
+          }
+        },
         {
           "@type": "Role",
           "roleName": "composer",
@@ -176,7 +219,8 @@
             "name": "Raymann Rayy"
           }
         }
-      ]
+      ],
+      "description": "A beatless reprise version of the devotional composition."
     },
     {
       "@type": "MusicRecording",
@@ -207,8 +251,15 @@
       "publisher": {
         "@id": "#jgrander"
       },
-      "description": "A romantic song built around the image of the moon and sky as two presences that feel inseparable.",
       "contributor": [
+        {
+          "@type": "Role",
+          "roleName": "primary artist",
+          "actor": {
+            "@type": "Person",
+            "name": "Raymann Rayy"
+          }
+        },
         {
           "@type": "Role",
           "roleName": "composer",
@@ -241,7 +292,8 @@
             "name": "Raymann Rayy"
           }
         }
-      ]
+      ],
+      "description": "A romantic song built around the image of the moon and sky as two presences that feel inseparable."
     },
     {
       "@type": "MusicRecording",
@@ -272,8 +324,15 @@
       "publisher": {
         "@id": "#jgrander"
       },
-      "description": "A continuation of Chand's emotional world. The sea and returning waves form a metaphor for two people separated by life's responsibilities yet drawn back to each other.",
       "contributor": [
+        {
+          "@type": "Role",
+          "roleName": "primary artist",
+          "actor": {
+            "@type": "Person",
+            "name": "Raymann Rayy"
+          }
+        },
         {
           "@type": "Role",
           "roleName": "composer",
@@ -314,7 +373,8 @@
             "name": "Raymann Rayy"
           }
         }
-      ]
+      ],
+      "description": "A continuation of Chand's emotional world. The sea and returning waves form a metaphor for two people separated by life's responsibilities yet drawn back to each other."
     },
     {
       "@type": "MusicRecording",
@@ -345,8 +405,15 @@
       "publisher": {
         "@id": "#jgrander"
       },
-      "description": "A collaboration with Ronit Singh shaped around the phrase 'Tum Ho Meri' and the feeling that someone can mean more than words can express.",
       "contributor": [
+        {
+          "@type": "Role",
+          "roleName": "primary artist",
+          "actor": {
+            "@type": "Person",
+            "name": "Raymann Rayy"
+          }
+        },
         {
           "@type": "Role",
           "roleName": "featured artist",
@@ -411,7 +478,8 @@
             "name": "Ronit Singh"
           }
         }
-      ]
+      ],
+      "description": "A collaboration with Ronit Singh shaped around the phrase 'Tum Ho Meri' and the feeling that someone can mean more than words can express."
     },
     {
       "@type": "MusicRecording",
@@ -442,8 +510,15 @@
       "publisher": {
         "@id": "#jgrander"
       },
-      "description": "The first release explicitly presented as part of The Night Man. Love transforms the night into a pink, luminous world; even in absence, the feeling of that light can remain.",
       "contributor": [
+        {
+          "@type": "Role",
+          "roleName": "primary artist",
+          "actor": {
+            "@type": "Person",
+            "name": "Raymann Rayy"
+          }
+        },
         {
           "@type": "Role",
           "roleName": "composer",
@@ -484,7 +559,8 @@
             "name": "Raymann Rayy"
           }
         }
-      ]
+      ],
+      "description": "The first release explicitly presented as part of The Night Man. Love transforms the night into a pink, luminous world; even in absence, the feeling of that light can remain."
     }
   ]
 }

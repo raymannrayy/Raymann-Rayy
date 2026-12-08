@@ -1,69 +1,292 @@
 {
   "artist": "Raymann Rayy",
-  "official_links": [
-    "https://open.spotify.com/artist/12O0QpNqkv87j4UoL214OR",
-    "https://youtube.com/@raymannrayy",
-    "https://www.instagram.com/raymannrayy",
-    "https://music.apple.com/us/artist/raymann-rayy/1463452369",
-    "https://musicbrainz.org/artist/d6f90df4-5c65-4f20-a7ce-012e657e45ae"
+  "entity_type": "Indian independent music artist",
+  "description": "Raymann Rayy brings together songwriting, composition, performance and visual storytelling. His work moves across romantic, cinematic and devotional expression, with each release contributing to a wider creative identity.",
+  "roles": [
+    "Writer",
+    "Composer",
+    "Singer",
+    "Director"
   ],
+  "official_links": {
+    "spotify": "https://open.spotify.com/artist/12O0QpNqkv87j4UoL214OR",
+    "youtube": "https://youtube.com/@raymannrayy",
+    "instagram": "https://www.instagram.com/raymannrayy",
+    "apple_music": "https://music.apple.com/us/artist/raymann-rayy/1463452369",
+    "musicbrainz": "https://musicbrainz.org/artist/d6f90df4-5c65-4f20-a7ce-012e657e45ae"
+  },
   "musicbrainz_mbid": "d6f90df4-5c65-4f20-a7ce-012e657e45ae",
-  "creative_universe": "The Night Man",
-  "label": "JGrander",
+  "artist_name_philosophy": {
+    "framework": [
+      {
+        "element": "RAY",
+        "meaning": "The rays of the Sun: powerful, intense and sometimes harsh, representing the energy and difficult experiences the world sends our way."
+      },
+      {
+        "element": "MANN (मन)",
+        "meaning": "The Moon. Like the Moon receiving sunlight and reflecting it as softer, calmer light, MANN represents transforming life's emotions, intensities and challenges into positivity, peace, love and romance."
+      },
+      {
+        "element": "RAYY",
+        "meaning": "With its double Y, RAYY represents the continuing ray of love: a light that keeps flowing, growing and reaching outward."
+      }
+    ],
+    "summary": "Raymann Rayy receives life's many emotions and reflects positivity, love and romance back into the world.",
+    "source": "Artist-authored Raymann Rayy × JGrander presentation, page 3."
+  },
+  "creative_universe": {
+    "name": "The Night Man",
+    "type": "Evolving musical world / interconnected creative universe",
+    "creator": "Raymann Rayy",
+    "tagline": "A world after dark.",
+    "signature_line": "After sunset. Before sunrise.",
+    "description": "The Night Man is an evolving musical world shaped by the many moods of the night—romance, mystery, intimacy and reflection. Each release reveals another emotional chapter. Songs can stand alone while recurring visuals, themes and details reveal connections.",
+    "creative_pillars": [
+      {
+        "name": "Sunset",
+        "meaning": "Emotions awaken."
+      },
+      {
+        "name": "Moon",
+        "meaning": "The inner world finds light."
+      },
+      {
+        "name": "XOXO",
+        "meaning": "Love and connection."
+      }
+    ],
+    "source": "Artist-authored presentation, pages 5 and 6; the three-pillar framework is also part of the artist's established project description."
+  },
+  "label": {
+    "name": "JGrander",
+    "description": "Independent music label and company. JGrander presents and develops the Raymann Rayy catalogue, supporting the artist's releases and creative direction.",
+    "source": "Artist-authored presentation, page 14."
+  },
   "releases": [
     {
       "name": "Ram Hanuman Chalisa",
       "release_date": "2024-01-16",
-      "duration": "7:01",
+      "duration": "PT7M1S",
+      "language": "Hindi",
+      "label": "JGrander",
       "isrc": "INT632404193",
       "upc": "8909040774297",
       "catalogue_number": "00SD0RHC5732024",
-      "description": "Devotional composition."
+      "credits": {
+        "primary_artist": [
+          "Raymann Rayy"
+        ],
+        "composer": [
+          "Raymann Rayy"
+        ],
+        "lyricist": [
+          "Goswami Tulsidasji",
+          "Raymann Rayy"
+        ],
+        "singer": [
+          "Raymann Rayy"
+        ],
+        "producer": [
+          "Raymann Rayy"
+        ]
+      },
+      "description": "A devotional musical project rooted in devotion to Shri Ram and Hanumanji. The audio was released on 16 January 2024; the music video followed on 22 January 2024."
     },
     {
       "name": "Ram Hanuman Chalisa (Reprised Version)",
       "release_date": "2024-04-13",
-      "duration": "7:01",
+      "duration": "PT7M1S",
+      "language": "Hindi",
+      "label": "JGrander",
       "isrc": "INI112200497",
       "upc": "8909091546614",
       "catalogue_number": "00RRRHCRFC42024",
-      "description": "Beatless reprise of the devotional composition."
+      "credits": {
+        "primary_artist": [
+          "Raymann Rayy"
+        ],
+        "composer": [
+          "Raymann Rayy"
+        ],
+        "lyricist": [
+          "Goswami Tulsidasji",
+          "Raymann Rayy"
+        ],
+        "singer": [
+          "Raymann Rayy"
+        ],
+        "producer": [
+          "Raymann Rayy"
+        ]
+      },
+      "description": "A beatless reprise version of the devotional composition."
     },
     {
       "name": "Chand",
       "release_date": "2024-09-12",
-      "duration": "3:36",
+      "duration": "PT3M36S",
+      "language": "Hindi",
+      "label": "JGrander",
       "isrc": "INP2X2400343",
       "upc": "8909154981512",
       "catalogue_number": "00WM000C5D42024",
-      "description": "Romantic song built around the image of the moon and sky as two presences that feel inseparable."
+      "credits": {
+        "primary_artist": [
+          "Raymann Rayy"
+        ],
+        "composer": [
+          "Raymann Rayy"
+        ],
+        "lyricist": [
+          "Raymann Rayy"
+        ],
+        "singer": [
+          "Raymann Rayy"
+        ],
+        "producer": [
+          "Raymann Rayy"
+        ]
+      },
+      "description": "A romantic song built around the image of the moon and sky as two presences that feel inseparable."
     },
     {
       "name": "Doobey Rahe Hum",
       "release_date": "2025-01-27",
-      "duration": "3:21",
+      "duration": "PT3M21S",
+      "language": "Hindi",
+      "label": "JGrander",
       "isrc": "INW522500001",
       "upc": "8905900922600",
       "catalogue_number": "00WM0DRH4772025",
-      "description": "A continuation of Chand's emotional world, using the sea and returning waves as a metaphor for two people drawn back to each other."
+      "credits": {
+        "primary_artist": [
+          "Raymann Rayy"
+        ],
+        "composer": [
+          "Raymann Rayy"
+        ],
+        "lyricist": [
+          "Raymann Rayy"
+        ],
+        "singer": [
+          "Raymann Rayy"
+        ],
+        "producer": [
+          "Raymann Rayy"
+        ],
+        "music_video_director": [
+          "Raymann Rayy"
+        ]
+      },
+      "description": "A continuation of Chand's emotional world. The sea and returning waves form a metaphor for two people separated by life's responsibilities yet drawn back to each other."
     },
     {
       "name": "Naseeb",
       "release_date": "2025-04-24",
-      "duration": "3:15",
+      "duration": "PT3M15S",
+      "language": "Hindi",
+      "label": "JGrander",
       "isrc": "INW522500006",
       "upc": "8909352283432",
       "catalogue_number": "00WM000NA502025",
-      "description": "Collaboration with Ronit Singh, shaped around the phrase 'Tum Ho Meri' and the feeling that someone can mean more than words can express."
+      "credits": {
+        "primary_artist": [
+          "Raymann Rayy"
+        ],
+        "featured_artist": [
+          "Ronit Singh"
+        ],
+        "composer": [
+          "Raymann Rayy",
+          "Ronit Singh"
+        ],
+        "lyricist": [
+          "Raymann Rayy",
+          "Ronit Singh"
+        ],
+        "singer": [
+          "Raymann Rayy"
+        ],
+        "producer": [
+          "Raymann Rayy",
+          "Ronit Singh"
+        ]
+      },
+      "description": "A collaboration with Ronit Singh shaped around the phrase 'Tum Ho Meri' and the feeling that someone can mean more than words can express."
     },
     {
       "name": "Gulaabi Raatein (From The Night Man)",
       "release_date": "2026-09-21",
-      "duration": "3:24",
+      "duration": "PT3M24S",
+      "language": "Hindi",
+      "label": "JGrander",
       "isrc": "INW522500015",
       "upc": "8909705208990",
       "catalogue_number": "000JGRTNC5C2026",
-      "description": "First release explicitly presented as part of The Night Man; love transforms the night into a pink, luminous world."
+      "credits": {
+        "primary_artist": [
+          "Raymann Rayy"
+        ],
+        "composer": [
+          "Raymann Rayy"
+        ],
+        "lyricist": [
+          "Raymann Rayy"
+        ],
+        "singer": [
+          "Raymann Rayy"
+        ],
+        "music_video_director": [
+          "Raymann Rayy"
+        ],
+        "music_director": [
+          "Raymann Rayy"
+        ]
+      },
+      "description": "The first release explicitly presented as part of The Night Man. Love transforms the night into a pink, luminous world; even in absence, the feeling of that light can remain."
     }
-  ]
+  ],
+  "artist_authored_song_stories": [
+    {
+      "release": "Gulaabi Raatein (From The Night Man)",
+      "chapter": "The first romantic chapter",
+      "story": "Every night carries a different feeling. Some are quiet, some hold memories, and some turn everything a little pink. Gulaabi Raatein opens The Night Man with a romantic after-dark mood where affection, atmosphere and imagination meet.",
+      "source": "Artist-authored presentation, page 6."
+    },
+    {
+      "release": "Doobey Rahe Hum",
+      "chapter": "The shore and the tide",
+      "story": "A story of two lovers finding their way back to each other. The sea and the shore become a metaphor for love: the waves travel, return and keep reaching for the shore, while the shore waits and remains constant. At its heart, the song is about patience, longing, persistence and the feeling of reunion.",
+      "source": "Artist-authored presentation, page 7."
+    },
+    {
+      "release": "Chand",
+      "chapter": "A connected chapter",
+      "story": "Chand is part of the emotional thread that continues into Doobey Rahe Hum. The artist describes the two songs as connected chapters.",
+      "source": "Artist-authored presentation, page 8."
+    },
+    {
+      "release": "Naseeb",
+      "chapter": "Featuring Ronit Singh",
+      "story": "A collaboration featuring Raymann Rayy and Ronit Singh. Raymann Rayy is credited as singer, while composition and lyrics are credited to Raymann Rayy and Ronit Singh. The chapter highlights the shared creative contribution behind the release.",
+      "source": "Artist-authored presentation, page 9; specific credits remain governed by distributor metadata."
+    },
+    {
+      "release": "Ram Hanuman Chalisa",
+      "chapter": "A devotional release",
+      "story": "A devotional release in the Raymann Rayy catalogue, bringing a spiritual dimension alongside the romantic and cinematic chapters. It stands as a distinct expression within the artist's body of work.",
+      "source": "Artist-authored presentation, page 10."
+    }
+  ],
+  "future_direction": {
+    "status": "Artist-stated plans in the December 2026 presentation; not released catalogue facts.",
+    "plans": [
+      "Around 30 songs in development for the next 12 months, with new releases planned to reveal different moods and perspectives from The Night Man.",
+      "New chapters from The Night Man.",
+      "Original English-language compositions.",
+      "Spanish-language explorations and adaptations.",
+      "Collaborations across India and international markets."
+    ],
+    "source": "Artist-authored presentation, pages 12–13."
+  }
 }

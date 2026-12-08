@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://raymannrayy.github.io/Raymann-Rayy/sitemap.xml
