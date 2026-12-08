@@ -1,23 +1,10 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset 
-  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://raymannrayy.github.io/Raymann-Rayy/</loc>
-  </url>
-  <url>
-    <loc>https://raymannrayy.github.io/Raymann-Rayy/artist.html</loc>
-  </url>
-  <url>
-    <loc>https://raymannrayy.github.io/Raymann-Rayy/music.html</loc>
-  </url>
-  <url>
-    <loc>https://raymannrayy.github.io/Raymann-Rayy/the-night-man.html</loc>
-  </url>
-  <url>
-    <loc>https://raymannrayy.github.io/Raymann-Rayy/credits.html</loc>
-  </url>
-  <url>
-    <loc>https://raymannrayy.github.io/Raymann-Rayy/faq.html</loc>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://raymannrayy.github.io/Raymann-Rayy/</loc></url>
+  <url><loc>https://raymannrayy.github.io/Raymann-Rayy/artist.html</loc></url>
+  <url><loc>https://raymannrayy.github.io/Raymann-Rayy/music.html</loc></url>
+  <url><loc>https://raymannrayy.github.io/Raymann-Rayy/the-night-man.html</loc></url>
+  <url><loc>https://raymannrayy.github.io/Raymann-Rayy/credits.html</loc></url>
+  <url><loc>https://raymannrayy.github.io/Raymann-Rayy/faq.html</loc></url>
 </urlset>
+
